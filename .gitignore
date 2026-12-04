@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.env
+archive.zip
+upload-test.txt
+dimension-test.jpg
+test-photo.jpg
